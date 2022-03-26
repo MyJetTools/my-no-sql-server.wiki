@@ -1,5 +1,3 @@
-# Table name validationn
-
 The table name can have 3-63 symbols
 
 Allowed symbos are:
