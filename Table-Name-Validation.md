@@ -8,7 +8,15 @@ Allowed symbos are:
 Additional restrictions:
 
 * table name can not have two and more dash '-' symbol
-  * Not Allowed Example: '**my--table-name**';
-* table name can be started from digit symbol or dash symbol
-  * Not Allowed Example: '**-my-table-name**';
-
+```diff
+-  * Not Allowed Example: 'my--table-name';
+```
+* table name can be started from digit symbol or dash symbol only
+```diff
+-  * Not Allowed Example: '-my-table-name';
+```
+  
+* table name can be ended with digit symbol or dash symbol only
+```diff
+-  * Not Allowed Example: 'my-table-name-';
+```
