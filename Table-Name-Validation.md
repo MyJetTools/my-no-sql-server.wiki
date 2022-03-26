@@ -7,6 +7,8 @@ Allowed symbos are:
 
 Additional restrictions:
 
-* table name can start only with symbol or letter - Not Allowed Example: '**my--table-name**';
-* table name can be started from digit symbol or dash symbol - Not Allowed Example: '**-my-table-name**';
+* table name can not have two and more dash '-' symbol
+  * Not Allowed Example: '**my--table-name**';
+* table name can be started from digit symbol or dash symbol
+  * Not Allowed Example: '**-my-table-name**';
 
