@@ -5,7 +5,7 @@ Allowed symbos are:
  * digits ['0'..'9']
  * dash symbol ['-']
 
-Additional restrictions;
+Additional restrictions:
 
 * table name can start only with symbol or letter - Not Allowed Example: '**my--table-name**';
 * table name can be started from digit symbol or dash symbol - Not Allowed Example: '**-my-table-name**';
