@@ -4,7 +4,9 @@ The settings file must have a .mynosqlserver filename and had been created in $H
 The format of the settings file is described here: https://github.com/MyJetTools/my-no-sql-server/blob/main/src/settings_reader.rs as SettingsModel
 
 
-## PersistenceDest parameter can have two different patterns;
+### PersistenceDest 
+
+can have two different patterns;
 * If we want to save tables to a folder
 ```
 PersistenceDest: ~/folder/
