@@ -1,4 +1,4 @@
-The settings file must have a .mynosqlserver filename and had been created in $HOME/.mynosqlserver path;
+The settings file must have a **.mynosqlserver** filename and had been created in **$HOME/.mynosqlserver** path;
 
 
 The format of the settings file is described here: https://github.com/MyJetTools/my-no-sql-server/blob/main/src/settings_reader.rs as SettingsModel
