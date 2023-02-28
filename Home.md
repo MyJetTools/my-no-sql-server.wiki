@@ -23,9 +23,22 @@ Example of the DbRow
   "RowKey": "RowKeyValue",
   "Timestamp": "2020-01-02T12:00:15.123456",
   "Expires": "2020-01-02T12:00:17.123456",
-  "CustomField1": 0.14.
+  "CustomField1": 0.14,
   "CustomField2": "123",
   "CustomField3": [1, 2, 3]
 }
 
 ```
+
+### Table and PartitionLey and RowKey;
+To Identify the DbRow you developer have to specify:
+* TableName - which table DbRow is kept in;
+* PartitionKey - which Partition DbRow is kept in;
+* RowKey - Id of DbRow;
+
+This way 
+ * if we specify TableName only - we get all the Rows of all partitions table;
+ * if we specify TableName + PartitionKey - we get all the rows of the Partition;
+ * if we specify TableName + PartitionKey + RowKey - we get the specific DbRow if it exists;
+
+
