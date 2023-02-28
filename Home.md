@@ -50,9 +50,12 @@ As well - we can specify the maximum amount of DbPartitions can be held inside T
 
 MyNoSqlServer cleans the old records keeping the maximum amount of DbRows or DbPartition using the LastReadMoment property;
 
-Every moment the developer inserts and updates the DbRow - LastReadMoment is updated to current moment automatically;
+Every moment the developer inserts and updates the DbRow - LastReadMoment is updated to the current moment automatically;
 
 ## Writers and Readers
+When microservice architecture is being designed - the system usually is separated into the Microservices which Write DbRows and Which read DbRows to execute allocated user flows. The writer works in a quite classic way. We do HTTP request to execute CRUD Operations.
+
+Readers on the other hand - are injected into microservices. They are Subscribed to tables and keep the local copy of table data inside the microservice.
 
 
 
