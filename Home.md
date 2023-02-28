@@ -52,6 +52,10 @@ MyNoSqlServer cleans the old records keeping the maximum amount of DbRows or DbP
 
 Every moment the developer inserts and updates the DbRow - LastReadMoment is updated to current moment automatically;
 
+## Writers and Readers
+
+
+
 
 
 
