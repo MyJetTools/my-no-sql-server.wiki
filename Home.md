@@ -2,13 +2,13 @@
 
 MyNoSqlServer is a caching concept which makes possible to keep cached data locally at the microservices.
 
-### MyNoSqlServer has 4 main components:
+## MyNoSqlServer has 4 main components:
 * MyNoSqlServer - Main node which has the ability to keep and update data;
 * MyNoSqlServerNode - The read replica, which synchronizes data from the Main node and keeps it at the local data center. (https://github.com/MyJetTools/my-no-sql-node)
 * MyNoSqlDataWriter - the client Library, which gives the ability to write data to the main node; (https://github.com/MyJetTools/my-no-sql-data-writer).
 * MyNoSqlTcpReader - the client library, which uses TCP/IP Binary protocol to synchronize to the microservice once it Updated in Master Node. (https://github.com/MyJetTools/my-no-sql-tcp-reader)
 
-### How Data is kept.
+## How Data is kept.
 
 Data is kept in DbRows. Each DbRow has reserved fields:
 * PartitionKey: String; - name of partition. Should be specified by the client.
@@ -31,14 +31,29 @@ Example of the DbRow
 ```
 
 ### Table and PartitionLey and RowKey;
-To Identify the DbRow you developer have to specify:
-* TableName - which table DbRow is kept in;
-* PartitionKey - which Partition DbRow is kept in;
+To Identify the DbRow your developer have to specify:
+* TableName - which table is DbRow kept in;
+* PartitionKey - which DbPartition is DbRow kept in;
 * RowKey - Id of DbRow;
 
 This way 
  * if we specify TableName only - we get all the Rows of all partitions table;
  * if we specify TableName + PartitionKey - we get all the rows of the Partition;
  * if we specify TableName + PartitionKey + RowKey - we get the specific DbRow if it exists;
+
+
+## Max DbRows per partition and MaxPartitions per Table parameters;
+
+Every moment we retrieve the Set of DbRows from MyNoSqlServer we can update the LastReadMoment of DbPartition and DbRows to the current one.
+As well - we can specify the maximum amount of DbRows can be held inside DbPartition;
+As well - we can specify the maximum amount of DbPartitions can be held inside Table;
+
+MyNoSqlServer cleans the old records keeping the maximum amount of DbRows or DbPartition using the LastReadMoment property;
+
+Every moment the developer inserts and updates the DbRow - LastReadMoment is updated to current moment automatically;
+
+
+
+
 
 
