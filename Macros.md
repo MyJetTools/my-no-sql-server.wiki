@@ -20,7 +20,8 @@ pub struct BidAskSnapshotNoSqlEntity {
 
 If we want to keep different model for each PartitionKey + RowKey combination - we use pair of macros #[enum_of_my_no_sql_entity] + #[enum_model]
 
-=
+
+Attribute enum_of_my_no_sql_entity has parameters: 
 
 ```rust
 use my_no_sql_macros::*;
