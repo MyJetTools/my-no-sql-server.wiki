@@ -58,7 +58,9 @@ When microservice architecture is being designed - the system usually is separat
 Readers on the other hand - are injected into microservices. They are Subscribed to tables and keep the local copy of table data inside the microservice.
 
 
+# Related Links:
 
+Using Macros to describe MyNoSqlTableEntity: https://github.com/MyJetTools/my-no-sql-sdk/wiki/Macros
 
 
 
